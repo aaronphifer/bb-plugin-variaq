@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Private security report
+    url: https://github.com/aaronphifer/bb-plugin-variaq/security/policy
+    about: Please do not disclose vulnerabilities in a public issue.
