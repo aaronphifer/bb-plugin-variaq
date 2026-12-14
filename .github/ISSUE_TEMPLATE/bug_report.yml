@@ -1,0 +1,42 @@
+name: Bug report
+description: Report a reproducible bb-plugin-variaq problem.
+title: "[Bug]: "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report this. Please remove tokens, private
+        hostnames and other sensitive values from logs before pasting them.
+  - type: input
+    attributes:
+      label: bb-plugin-variaq version
+      placeholder: "0.6.1"
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: BB version and OS
+      placeholder: "BB 0.46.x on Ubuntu 24.04"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1.
+        2.
+        3.
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Expected result
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Actual result
+      description: Include the error text or relevant log lines.
+    validations:
+      required: true
